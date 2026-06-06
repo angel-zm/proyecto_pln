@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/angelzamudio -type d -iname \"*ejemplo*\" -o -type d -iname \"*codigo*\" 2>/dev/null | head -10)",
+      "Read(//Users/angelzamudio/**)"
+    ]
+  }
+}
